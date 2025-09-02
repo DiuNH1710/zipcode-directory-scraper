@@ -1,0 +1,20 @@
+# Ignore Excel files
+*.xlsx
+*.xls
+*.csv
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Ignore virtual environment folders
+venv/
+.env/
+
+data.json
